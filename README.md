@@ -20,7 +20,7 @@ Artificial Intelligence final project, built on **CommiLink**, a freelance commi
 
 | | |
 |---|---|
-| **Team** | Marc Santiago, Francine Alvarez, Yasmin Ilagan |
+| **Team** | Francine Anne Alvarez, Yasmin Ivy Ilagan, and Marc Stephen Santiago |
 | **Course** | Artificial Intelligence · BS Computer Science, Batangas State University |
 | **Partner project** | CommiLink (3rd year, Application Development) |
 | **Algorithm** | A\* search (Hart, Nilsson and Raphael, 1968) |
