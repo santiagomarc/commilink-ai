@@ -249,4 +249,4 @@ Ahad690. (n.d.). *Fiverr Gigs* [Dataset]. Hugging Face. CC BY 4.0. https://huggi
 
 ## About the base app
 
-CommiLink is a Flutter and Supabase app for commissioning freelance work, with escrow payments, orders, chat and a wallet. It was built by a 3rd-year Application Development team in [ZhaiSpace/CommiLink](https://github.com/ZhaiSpace/CommiLink), and this repository is a fork of it. Their backend notes are in [`BACKEND_CHANGES.md`](BACKEND_CHANGES.md).
+CommiLink is a Flutter and Supabase app for commissioning freelance work, with escrow payments, orders, chat and a wallet. It was built by a 3rd-year Application Development team in [ZhaiSpace/CommiLink-Final-Project](https://github.com/ZhaiSpace/CommiLink-Final-Project), and this repository is a fork of it. Their backend notes are in [`BACKEND_CHANGES.md`](BACKEND_CHANGES.md).
