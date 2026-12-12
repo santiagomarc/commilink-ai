@@ -24,7 +24,7 @@ Artificial Intelligence final project, built on **CommiLink**, a freelance commi
 | **Course** | Artificial Intelligence · BS Computer Science, Batangas State University |
 | **Partner project** | CommiLink (3rd year, Application Development) |
 | **Algorithm** | A\* search (Hart, Nilsson and Raphael, 1968) |
-| **Video** | Coming soon |
+| **Video** | [Watch the video](https://drive.google.com/file/d/1O-xqbXbZlaiKXt1HRAaF5NPxvL6L_vNZ/view?usp=sharing) |
 
 <br>
 
